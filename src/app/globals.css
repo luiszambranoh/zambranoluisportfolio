@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --background: hsl(0, 0%, 10%);
+  --header: hsl(178, 100%, 60%);
+  --text: hsl(0, 0%, 80%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-header: var(--header);
+  --color-text: var(--text);
+}
